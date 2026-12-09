@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kopi Bingung — Artisan Coffee Roastery</title>
+
+    <!-- Modern Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Coffee <span> Semesta</span>.</a>
+
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#products">Produk</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search-button" aria-label="Cari"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button" aria-label="Keranjang"><i data-feather="shopping-bag"></i></a>
+        <a href="#" id="hamburger-menu" aria-label="Menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- Search Form start -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="Cari kopi favoritmu..." />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+      <!-- Search Form end -->
+
+      <!-- Shopping Cart start -->
+      <div class="shopping-cart">
+        <div class="cart-header">
+          <h4>Keranjang Belanja</h4>
+        </div>
+        <div class="cart-item">
+          <img
+            src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=200&h=200&q=80"
+            alt="Arabica Gayo"
+          />
+          <div class="item-detail">
+            <h3>Arabica Gayo 250g</h3>
+            <div class="item-price">IDR 65K</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+        <div class="cart-item">
+          <img
+            src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&fit=crop&w=200&h=200&q=80"
+            alt="House Blend"
+          />
+          <div class="item-detail">
+            <h3>House Blend Espresso</h3>
+            <div class="item-price">IDR 55K</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+      </div>
+      <!-- Shopping Cart end -->
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <span class="badge">Artisan Roastery & Coffee Bar</span>
+        <h1>Seduhan Tenang di Tengah <span>Hiruk Pikuk</span></h1>
+        <p>
+          Biji kopi nusantara pilihan yang disangrai dengan presisi untuk menemani setiap jeda dan percakapan Anda.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="cta">Eksplorasi Menu</a>
+          <a href="#products" class="cta-secondary">Beli Biji Kopi</a>
+        </div>
+      </main>
+    </section>
+    <!-- Hero Section end -->
+
+    <!-- About Section start -->
+    <section id="about" class="about">
+      <div class="section-header">
+        <span class="subtitle">Cerita Kami</span>
+        <h2>Filosofi Secangkir <span>Kopi</span></h2>
+      </div>
+
+      <div class="row">
+        <div class="about-img">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+            alt="Tentang Kopi Bingung"
+          />
+        </div>
+        <div class="content">
+          <h3>Dari Petani Lokal Langsung ke Cangkir Anda</h3>
+          <p>
+            Kami bekerja sama langsung dengan petani kopi di berbagai dataran tinggi Indonesia untuk memastikan setiap biji dipetik pada tingkat kematangan optimal.
+          </p>
+          <p>
+            Melalui proses sangrai dalam skala kecil (small-batch roasting), kami menjaga karakter alami rasa dan aroma agar tetap autentik di setiap seduhan.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <h4>100%</h4>
+              <span>Arabica Pilihan</span>
+            </div>
+            <div class="stat-item">
+              <h4>Fresh</h4>
+              <span>Roasted Mingguan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Menu Section start -->
+    <section id="menu" class="menu">
+      <div class="section-header">
+        <span class="subtitle">Signature Bar</span>
+        <h2><span>Menu</span> Kami</h2>
+        <p>
+          Racikan klasik dan kreasi modern yang diseduh segar setiap hari oleh barista kami.
+        </p>
+      </div>
+
+      <div class="row">
+        <div class="menu-card">
+          <div class="menu-img-wrapper">
+            <img
+              src="gambar/espresso.jpg"
+              onerror="this.src='https ://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&h=400&q=80'"
+              alt="Espresso"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Espresso</h3>
+          <p class="menu-card-desc">Ekstraksi murni biji kopi pilihan dengan crema tebal.</p>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrapper">
+            <img
+              src="gambar/Cappucino.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=400&h=400&q=80'"
+              alt="Cappuccino"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Cappuccino</h3>
+          <p class="menu-card-desc">Perpaduan seimbang espresso, susu hangat, dan microfoam.</p>
+          <p class="menu-card-price">IDR 25K</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrapper">
+            <img
+              src="gambar/caffe lathe.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=400&h=400&q=80'"
+              alt="Cafe Latte"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Cafe Latte</h3>
+          <p class="menu-card-desc">Tekstur susu lembut berpadu dengan karakter kopi yang halus.</p>
+          <p class="menu-card-price">IDR 25K</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrapper">
+            <img
+              src="gambar/Americano.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=400&h=400&q=80'"
+              alt="Americano"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Americano</h3>
+          <p class="menu-card-desc">Double shot espresso dengan air mineral panas yang menyegarkan.</p>
+          <p class="menu-card-price">IDR 20K</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrapper">
+            <img
+              src="gambar/Moccacino.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=400&h=400&q=80'"
+              alt="Moccacino"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Moccacino</h3>
+          <p class="menu-card-desc">Harmoni cokelat premium, espresso pekat, dan susu segar.</p>
+          <p class="menu-card-price">IDR 28K</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-img-wrapper">
+            <img
+              src="gambar/Macciatho.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=400&h=400&q=80'"
+              alt="Macchiato"
+              class="menu-card-img"
+            />
+          </div>
+          <h3 class="menu-card-title">Caramel Macchiato</h3>
+          <p class="menu-card-desc">Sentuhan saus karamel manis di atas lapisan susu dan espresso.</p>
+          <p class="menu-card-price">IDR 22K</p>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section end -->
+
+    <!-- Products Section start -->
+    <section class="products" id="products">
+      <div class="section-header">
+        <span class="subtitle">Home Brewing</span>
+        <h2><span>Produk Unggulan</span> Kami</h2>
+        <p>
+          Bawa pulang pengalaman menyeduh kopi kualitas kedai langsung di dapur Anda.
+        </p>
+      </div>
+
+      <div class="row">
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=500&h=500&q=80"
+              alt="Aceh Gayo Wine"
+            />
+            <div class="product-icons">
+              <a href="#" aria-label="Tambah ke keranjang"><i data-feather="shopping-bag"></i></a>
+              <a href="#" class="item-detail-button" aria-label="Lihat detail"><i data-feather="eye"></i></a>
+            </div>
+          </div>
+          <div class="product-content">
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <h3>Aceh Gayo Natural</h3>
+            <div class="product-price">IDR 65K <span>IDR 85K</span></div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&fit=crop&w=500&h=500&q=80"
+              alt="Toraja Sapan"
+            />
+            <div class="product-icons">
+              <a href="#" aria-label="Tambah ke keranjang"><i data-feather="shopping-bag"></i></a>
+              <a href="#" class="item-detail-button" aria-label="Lihat detail"><i data-feather="eye"></i></a>
+            </div>
+          </div>
+          <div class="product-content">
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <h3>Toraja Sapan Washed</h3>
+            <div class="product-price">IDR 70K <span>IDR 90K</span></div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=500&h=500&q=80"
+              alt="House Blend Bingung"
+            />
+            <div class="product-icons">
+              <a href="#" aria-label="Tambah ke keranjang"><i data-feather="shopping-bag"></i></a>
+              <a href="#" class="item-detail-button" aria-label="Lihat detail"><i data-feather="eye"></i></a>
+            </div>
+          </div>
+          <div class="product-content">
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <h3>Signature House Blend</h3>
+            <div class="product-price">IDR 55K <span>IDR 75K</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Products Section end -->
+
+    <!-- Contact Section start -->
+    <section id="contact" class="contact">
+      <div class="section-header">
+        <span class="subtitle">Lokasi & Reservasi</span>
+        <h2><span>Kontak</span> Kami</h2>
+        <p>
+          Singgah ke kedai kami atau kirimkan pesan untuk pemesanan biji kopi skala besar.
+        </p>
+      </div>
+
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63331.42815711685!2d113.3852845!3d-7.1714825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd77f0c7f22e91f%3A0x4027a76e3530080!2sKec.%20Proppo%2C%20Kabupaten%20Pamekasan%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+
+        <form action="">
+          <h3>Kirim Pesan</h3>
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="Nama lengkap" />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="email" placeholder="Alamat email" />
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="tel" placeholder="Nomor WhatsApp" />
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section end -->
+
+    <!-- Footer start -->
+    <footer>
+      <div class="footer-content">
+        <a href="#" class="footer-logo">kopi<span>bingung</span>.</a>
+        <div class="links">
+          <a href="#home">Home</a>
+          <a href="#about">Tentang</a>
+          <a href="#menu">Menu</a>
+          <a href="#products">Produk</a>
+          <a href="#contact">Kontak</a>
+        </div>
+        <div class="socials">
+          <a href="#"><i data-feather="instagram"></i></a>
+          <a href="#"><i data-feather="twitter"></i></a>
+          <a href="#"><i data-feather="facebook"></i></a>
+        </div>
+      </div>
+
+      <div class="credit">
+        <p>&copy; 2026 <span>Kopi Bingung</span>. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Modal Box Item Detail start -->
+    <div class="modal" id="item-detail-modal">
+      <div class="modal-container">
+        <a href="#" class="close-icon"><i data-feather="x"></i></a>
+        <div class="modal-content">
+          <img
+            src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=500&h=500&q=80"
+            alt="Aceh Gayo Natural"
+          />
+          <div class="product-content">
+            <span class="modal-tag">Single Origin • 250g</span>
+            <h3>Aceh Gayo Natural</h3>
+            <p>
+              Diproses secara natural di ketinggian 1.500 mdpl, menghasilkan notes buah beri segar, cokelat hitam, dan aftertaste manis yang panjang. Cocok untuk seduhan V60 maupun Kalita Wave.
+            </p>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 65K <span>IDR 85K</span></div>
+            <a href="#" class="modal-btn"><i data-feather="shopping-bag"></i> <span>Tambah ke Keranjang</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal Box Item Detail end -->
+
+    <!-- Feather Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>
